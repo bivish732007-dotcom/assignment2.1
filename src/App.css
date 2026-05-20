@@ -1,0 +1,292 @@
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 30px 0;
+}
+
+.navbar {
+  background-color: #0f766e;
+  color: white;
+  padding: 18px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  font-size: 28px;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #ccfbf1;
+}
+
+.nav-btn {
+  padding: 8px 14px;
+  background-color: white;
+  color: #0f766e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(to right, #ccfbf1, #e0f2fe);
+}
+
+.hero h1 {
+  font-size: 52px;
+  color: #0f766e;
+  margin-bottom: 8px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  color: #134e4a;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 18px;
+  color: #334155;
+}
+
+.hero button {
+  margin-top: 25px;
+}
+
+.login-box {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 28px;
+  background-color: white;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  border-radius: 14px;
+}
+
+.login-box h2 {
+  text-align: center;
+  color: #0f766e;
+  margin-bottom: 18px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  padding: 11px 16px;
+  background-color: #0f766e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #115e59;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.dashboard {
+  background-color: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.dashboard h2 {
+  color: #0f766e;
+  margin-bottom: 20px;
+}
+
+.patient-info {
+  background-color: #f0fdfa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.stat-card {
+  background-color: #ecfeff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #99f6e4;
+}
+
+.stat-card h3 {
+  font-size: 32px;
+  color: #0f766e;
+}
+
+.stat-card p {
+  color: #475569;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 {
+  color: #0f766e;
+  margin-bottom: 18px;
+}
+
+.card p {
+  line-height: 1.7;
+}
+
+.medicine-list {
+  display: grid;
+  gap: 15px;
+}
+
+.medicine-card,
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.medicine-card h3,
+.list-item h3 {
+  color: #0f766e;
+  margin-bottom: 6px;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.delete-btn,
+.list-item button {
+  background-color: #dc2626;
+}
+
+.delete-btn:hover,
+.list-item button:hover {
+  background-color: #b91c1c;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.taken {
+  color: green;
+}
+
+.pending {
+  color: orange;
+}
+
+.notification {
+  background-color: #fffbeb;
+  border-left: 5px solid #f59e0b;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.notification h2 {
+  color: #92400e;
+  margin-bottom: 10px;
+}
+
+.notification p {
+  color: #78350f;
+  margin-bottom: 6px;
+}
+
+.footer {
+  background-color: #0f766e;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .medicine-card,
+  .list-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+}
